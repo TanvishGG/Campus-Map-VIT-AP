@@ -1,0 +1,31 @@
+{
+  "offices": [
+    {
+      "id": "dean_scope_office",
+      "name": "Dean SCOPE",
+      "type": "Office",
+      "room_number": "CB-320",
+      "latitude": 16.494138,
+      "longitude": 80.498945,
+      "tags": {
+        "office": "dean",
+        "building": "Central Block",
+        "floor": "3"
+      }
+    },
+    {
+      "id": "accounts_office",
+      "name": "Accounts Office",
+      "type": "Office",
+      "floor": "G",
+      "room_number": "CB-G01",
+      "latitude": 16.494637,
+      "longitude": 80.498725,
+      "tags": {
+        "office": "accounts",
+        "building": "Administration Block",
+        "floor": "1"
+      }
+    }
+  ]
+}

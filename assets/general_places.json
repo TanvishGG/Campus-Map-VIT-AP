@@ -1,0 +1,38 @@
+{
+  "places": [
+    {
+      "id": "atm_central",
+      "name": "ATM INDIAN BANK",
+      "type": "ATM",
+      "room_number": "AB-2 Ground Floor",
+      "latitude": 16.495650,
+      "longitude": 80.498162,
+      "tags": {
+        "amenity": "atm"
+      }
+    },
+    {
+      "id": "medical_center",
+      "name": "Medical Center",
+      "type": "Healthcare",
+      "room_number": "AB-1 Ground Floor",
+      "latitude": 16.495889,
+      "longitude": 80.500681,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "yes"
+      }
+    },
+    {
+      "id": "post_office",
+      "name": "Post Office",
+      "type": "Post Office",
+      "room_number": "AB-1 Ground Floor",
+      "latitude": 16.495581,
+      "longitude": 80.500072,
+      "tags": {
+        "amenity": "post_office"
+      }
+    }
+  ]
+}
